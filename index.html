@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <title>A Little Letter for You ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="locked">
+    <audio
+      id="song"
+      src="assets/song.mp3"
+      loop
+      preload="auto"
+      playsinline
+    ></audio>
+    <div id="bg" aria-hidden="true"></div>
+    <div id="hearts" aria-hidden="true"></div>
+
+    <!-- Opening screen -->
+    <div id="intro">
+      <div class="float">
+        <button id="env" class="env" aria-label="Open your letter">
+          <span class="back"></span>
+          <span class="card"><i>♡</i></span>
+          <span class="front"></span>
+          <span class="fold"></span>
+          <span class="flap"></span>
+          <span class="seal">♥</span>
+        </button>
+      </div>
+      <p class="hint">Tap to open hehe ♡</p>
+    </div>
+
+    <button
+      id="music"
+      class="music"
+      hidden
+      aria-label="Pause music"
+      aria-pressed="true"
+    >
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path class="ic-play" d="M8 5v14l11-7z" />
+        <path class="ic-pause" d="M7 5h4v14H7zM13 5h4v14h-4z" />
+      </svg>
+    </button>
+
+    <main id="main">
+      <!-- The letter -->
+      <section class="letter-wrap">
+        <article class="paper rv">
+          <span class="tape t1"></span><span class="tape t2"></span>
+          <span class="deco d1">✿</span><span class="deco d2">♡</span
+          ><span class="deco d3">✦</span>
+          <p class="to">To my Baby Haidee,</p>
+          <p class="big">Happy Anniversary!</p>
+          <p>
+            Sometimes, I find myself looking back at all the little moments
+            we've shared, and I realize just how lucky I am to have you.
+          </p>
+          <p>
+            From the very beginning, to all our dates, adventures (mostly
+            vigan), random laughs, and memories we've made, every moment with
+            you has become the thing I treasure most.
+          </p>
+          <p>
+            I know we aren't perfect, and life isn't always going to be easy. We
+            might not always have the biggest budget, the grandest dates, or
+            everything figured out. But honestly, I wouldn't trade what we have
+            for anything.
+          </p>
+          <p>
+            I love discovering new things with you, celebrating your
+            achievements, being there through your ups and downs, and simply
+            enjoying the little things together.
+          </p>
+          <p>
+            I hope you know how much I appreciate you (I know ulit ulit, but
+            know that I always will). I hope that I will still be able to make
+            you feel loved, appreciated, and supported, just as much as you make
+            me feel.
+          </p>
+          <p>
+            And in the future, there are still so many places to visit, memories
+            to create, milestones to celebrate, and ordinary days I look forward
+            to spending with you.
+          </p>
+          <p>
+            And if there's one thing I know, it's that I want to keep choosing
+            you through all of it.
+          </p>
+          <p>
+            Thank you for being my partner, my best friend, and my favorite
+            person.
+          </p>
+          <p class="sign">I love you babyyyyyyy, always. ♡</p>
+        </article>
+      </section>
+
+      <div class="divider rv"><span>Our Memories</span></div>
+
+      <!-- Memories -->
+      <div class="memories">
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/Where%20it%20started.jpg"
+              width="1280"
+              height="854"
+              loading="lazy"
+              decoding="async"
+              alt="Where it all started"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>Where It All Started</h2>
+            <p>
+              It all started with a little bouquet and a whole lot of courage.
+            </p>
+            <p>
+              I still remember how embarrassed I was giving you those flowers
+              during our graduation, especially because yours was the smallest
+              bouquet MWEHEHEHEHEHE.
+            </p>
+            <p>
+              But looking back, I wouldn't change a thing. It may have been a
+              small bouquet, but it was one of our biggest moments.
+            </p>
+            <p>
+              And I will never regret choosing that day to show you how much you
+              meant to me.
+            </p>
+          </div>
+        </section>
+
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/dates.jpg"
+              width="1600"
+              height="1186"
+              loading="lazy"
+              decoding="async"
+              alt="Our little dates"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>Our Dates</h2>
+            <p>
+              One of my favorite things will always be going on dates with you
+              (although we don't always go that often).
+            </p>
+            <p>
+              We may not have the budget for fancy restaurants, but honestly,
+              that has never mattered to me (real, sorry in the future siguro no
+              bumaknang nak).
+            </p>
+            <p>
+              Whether we're eating somewhere simple or just spending time
+              together, I always enjoy having you by my side.
+            </p>
+            <p>
+              It's never really about where we go. It's about getting to spend
+              another day with you.
+            </p>
+          </div>
+        </section>
+
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/travel.JPG"
+              width="1600"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+              alt="My favorite travel buddy"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>My Favorite Travel Buddy</h2>
+            <p>
+              I love being your travel buddy! (hopefully umado pay papanan ta
+              soon)
+            </p>
+            <p>
+              There's something special about goint to new places, experiencing
+              new things, and making memories with you along the way.
+            </p>
+            <p>
+              I hope we get to see more of the world together, because there's
+              no one else I'd rather have beside me.
+            </p>
+          </div>
+        </section>
+
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/milestones.jpg"
+              width="1600"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+              alt="Growing together"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>Growing Together</h2>
+            <p>
+              I love being part of your journey and getting to witness all the
+              things you've accomplished. (so proud of you babyyyyy)
+            </p>
+            <p>
+              I know I may have missed some of your important milestones
+              (pinning hehe, etc.), but please know that I am always proud of
+              you.
+            </p>
+            <p>
+              I hope you never forget how capable you are and how much you
+              deserve every good thing that comes your way.
+            </p>
+            <p>
+              I can't wait to celebrate even more of your achievements and see
+              you reach all the dreams you're working towards (graduation soon).
+            </p>
+          </div>
+        </section>
+
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/pets.jpg"
+              width="1600"
+              height="1195"
+              loading="lazy"
+              decoding="async"
+              alt="Your big heart"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>Your Furparent Side</h2>
+            <p>
+              One thing I really love about you is how you see animals as
+              family.
+            </p>
+            <p>
+              The way you care for them and give them so much love says a lot
+              about the kind of person you are.
+            </p>
+            <p>
+              I love seeing that soft side of you, and I hope you never lose
+              that.
+            </p>
+            <p>It's one of the many little things that I admire about you.</p>
+            <p>
+              We love you! From: Manny, ChunChun, Butit, Garfie, Anyeong Cat and
+              Children, Dong, Peter, Cream-O, Bogart, Siopao, Dracu, Robert,
+              ChanChan, Dong Jr., Pelay, Puraw, Maja, Oddie, Choco, Milo 😇,
+              Orange Mama Cat 😇, Cici 😇.
+            </p>
+          </div>
+        </section>
+
+        <section class="mem">
+          <figure class="polaroid rv">
+            <img
+              src="assets/images/best%20friend.JPG"
+              width="1600"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+              alt="My favorite person and best friend"
+            />
+          </figure>
+          <div class="txt rv">
+            <h2>My Best Friend</h2>
+            <p>
+              Of course, I love being your boyfriend, but I also love being your
+              best friend.
+            </p>
+            <p>
+              I love how we can laugh at the most random things, have fun over
+              the simplest moments, and be completely weird around each other
+              (uray no kasla ta agmauyong).
+            </p>
+            <p>
+              I love that I don't always have to be serious around you. I can
+              just be myself.
+            </p>
+            <p>
+              And honestly, having someone I can love romantically while also
+              having so much fun with as my best friend is one of the greatest
+              things about us.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Final section -->
+      <section id="ending">
+        <span class="sp s1">✦</span><span class="sp s2">♡</span
+        ><span class="sp s3">✿</span><span class="sp s4">✦</span
+        ><span class="sp s5">♡</span><span class="sp s6">✿</span>
+        <div class="grid">
+          <p class="lyric l rv">
+            At kahit madalas na tayong,<br />Di magkasunduan,<br />Ikaw pa rin
+            ang uuwian
+          </p>
+          <div class="strip rv">
+            <img
+              src="assets/images/end.jpg"
+              width="622"
+              height="1570"
+              loading="lazy"
+              decoding="async"
+              alt="Our photo strip: four photo booth pictures of us"
+            />
+          </div>
+          <p class="lyric r rv">
+            At kung umabot man sa dulo,<br />At tatanda na tayo,<br />Ikaw pa
+            rin ang uuwian
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
